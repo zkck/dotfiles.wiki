@@ -15,6 +15,6 @@ dotfiles config --local status.showUntrackedFiles no
 
 In case of already having some stock dotfiles which might get overwritten, you could use `dotfiles checkout -f` which will rewrite the already existing files.
 
-# Dependencies
+## Dependencies
 
 TODO
