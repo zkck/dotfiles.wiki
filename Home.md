@@ -2,7 +2,7 @@ Welcome to my dotfiles wiki!
 
 # Installation
 
-This dotfiles repository is meant to be used as described in the [https://wiki.archlinux.org/title/Dotfiles#Tracking_dotfiles_directly_with_Git](ArchWiki), i.e. directly with git. The instructions are given below for convenience.
+This dotfiles repository is meant to be used as described in the [ArchWiki](https://wiki.archlinux.org/title/Dotfiles#Tracking_dotfiles_directly_with_Git), i.e. directly with git. The instructions are given below for convenience.
 
 To install this dotfiles repository, use the following commands:
 
