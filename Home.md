@@ -49,6 +49,8 @@ in NeoVim or still in the shell.
 
 Run the `zi` command in your shell.
 
+![](images/zoxide.png)
+
 ## Edit current shell command with Vim
 
 Type `alt-e` when in your shell.
