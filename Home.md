@@ -43,6 +43,8 @@ The tmux configuration includes a binding for opening the directory of the
 current pane in lazygit with `ctrl-b` then `g`. Works anywhere, whether you're
 in NeoVim or still in the shell.
 
+![](images/lazygit.png)
+
 ## Changing directory with zoxide
 
 Run the `zi` command in your shell.
