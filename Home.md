@@ -2,7 +2,9 @@ Welcome to my dotfiles wiki!
 
 # Installation
 
-This dotfiles repository is meant to be used as described in the [ArchWiki](https://wiki.archlinux.org/title/Dotfiles#Tracking_dotfiles_directly_with_Git), i.e. directly with git. The instructions are given below for convenience.
+This dotfiles repository is meant to be used as described in the
+[ArchWiki](https://wiki.archlinux.org/title/Dotfiles#Tracking_dotfiles_directly_with_Git),
+i.e. directly with git. The instructions are given below for convenience.
 
 To install this dotfiles repository, use the following commands:
 
@@ -13,8 +15,16 @@ dotfiles checkout
 dotfiles config --local status.showUntrackedFiles no
 ```
 
-In case of already having some stock dotfiles which might get overwritten, you could use `dotfiles checkout -f` which will rewrite the already existing files.
+In case of already having some stock dotfiles which might get overwritten, you
+could use `dotfiles checkout -f` which will rewrite the already existing files.
 
 ## Dependencies
 
-TODO
+Below is the list of software I use, together with the version that I use it
+with. Before using this repository, make sure all of the below is installed.
+
+|           | Version |
+| --------- | ------- |
+| lazygit   |         |
+| alacritty |         |
+| tmux      |         |
