@@ -37,4 +37,7 @@ an additional `~/config/` folder and a `fish` abbreviation.
 
 # Usage
 
-TODO
+## Opening the current directory in lazygit
+
+The tmux configuration includes a binding for opening the directory of the
+current pane in lazygit with `ctrl-b` then `g`.
