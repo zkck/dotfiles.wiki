@@ -20,20 +20,15 @@ could use `dotfiles checkout -f` which will rewrite the already existing files.
 
 ## Dependencies
 
-Below is the list of software I use, together with the version that I use it
-with. Before using this repository, make sure all of the below is installed.
+You can setup all dependencies with the Nix Flake provided in `nix/`. Make sure
+you have [Nix](https://nixos.org/download/#nix-install-linux) installed, then
+simply run the following command from your home directory:
 
-| Tool                                                | Version                     |
-| --------------------------------------------------- | --------------------------- |
-| [lazygit](https://github.com/jesseduffield/lazygit) |                             |
-| [alacritty](https://github.com/alacritty/alacritty) | 0.13.0-dev                  |
-| [tmux](https://github.com/tmux/tmux)                | 3.4                         |
-| [fish](https://github.com/fish-shell/fish-shell)    | 3.6.1                       |
-| [zoxide](https://github.com/ajeetdsouza/zoxide)     | 0.9.2                       |
-| [neovim](https://github.com/neovim/neovim)          | v0.10.0-dev-2543+gade1b12f4 |
+```bash
+nix develop ./nix/
+```
 
-If you don't use NeoVim, the terminal setup works without it, you'll just have
-an additional `~/config/` folder and a `fish` abbreviation.
+This enters the Nix `devShell` with tmux as starting point. Enjoy!
 
 # Usage
 
