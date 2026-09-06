@@ -13,6 +13,8 @@ git clone --bare https://github.com/zkck/dotfiles $HOME/.dotfiles
 alias dotfiles='/usr/bin/git --git-dir="$HOME/.dotfiles/" --work-tree="$HOME"'
 dotfiles checkout
 dotfiles config --local status.showUntrackedFiles no
+# for kickstart.nvim
+dotfiles submodule update --init --recursive
 ```
 
 In case of already having some stock dotfiles which might get overwritten, you
